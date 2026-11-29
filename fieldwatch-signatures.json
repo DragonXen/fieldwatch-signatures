@@ -1,7 +1,7 @@
 {
     "format": "radio-signatures",
     "formatVersion": 1,
-    "exportedAt": "2026-11-25T20:31:08.315909Z",
+    "exportedAt": "2026-11-29T11:36:37.060575Z",
     "appVersion": "1.2.2",
     "catalogVersion": 118,
     "publisher": "fieldwatch",
@@ -962,6 +962,14 @@
                     "companyId": 0,
                     "dataPrefixHex": "",
                     "radio": "BLE",
+                    "enabled": true
+                },
+                {
+                    "kind": "SERVICE_UUID",
+                    "text": "FE03",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
                     "enabled": true
                 }
             ],
@@ -8014,6 +8022,31 @@
             "publisher": "fieldwatch"
         },
         {
+            "id": "be531f5f-872a-4d69-bc6b-30b61a313567",
+            "name": "Atheros",
+            "enabled": true,
+            "matchAny": true,
+            "colorIndex": 6,
+            "rules": [
+                {
+                    "kind": "VENDOR_IE_OUI",
+                    "text": "00:03:7F",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                }
+            ],
+            "minPeers": 0,
+            "peerWindowSec": 60,
+            "clusterByOui": false,
+            "sequentialMac": false,
+            "notes": "4 APs in the log matched vendor IE 00:03:7F. Shared on-air ID, not a one-radio MAC. Change the name or class, then Save.",
+            "attentionNote": "",
+            "builtIn": false,
+            "kind": "ISP"
+        },
+        {
             "id": "fleet-target-atrius",
             "name": "Atrius cart tag",
             "enabled": true,
@@ -9895,6 +9928,14 @@
                 {
                     "kind": "OUI",
                     "text": "AC:87:46",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                },
+                {
+                    "kind": "SERVICE_UUID",
+                    "text": "42594420-4155-544F-E0A9-E50E24DCCA9E",
                     "companyId": 0,
                     "dataPrefixHex": "",
                     "radio": null,
@@ -24054,6 +24095,31 @@
             "publisher": "fieldwatch"
         },
         {
+            "id": "73c1dc8e-2be9-4350-bb5a-228b64b80871",
+            "name": "Espressif Inc.",
+            "enabled": true,
+            "matchAny": true,
+            "colorIndex": 6,
+            "rules": [
+                {
+                    "kind": "VENDOR_IE_OUI",
+                    "text": "18:FE:34",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                }
+            ],
+            "minPeers": 0,
+            "peerWindowSec": 60,
+            "clusterByOui": false,
+            "sequentialMac": false,
+            "notes": "ESP32 or ESP8266",
+            "attentionNote": "",
+            "builtIn": false,
+            "kind": "HOME"
+        },
+        {
             "id": "fleet-estimote",
             "name": "Estimote",
             "enabled": true,
@@ -25270,6 +25336,31 @@
             "builtIn": true,
             "kind": "WEARABLE",
             "publisher": "fieldwatch"
+        },
+        {
+            "id": "cf278caf-7c6d-4e5a-be50-0a6c1292252c",
+            "name": "Fitness Machine",
+            "enabled": true,
+            "matchAny": true,
+            "colorIndex": 6,
+            "rules": [
+                {
+                    "kind": "SERVICE_UUID",
+                    "text": "1826",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "BLE",
+                    "enabled": true
+                }
+            ],
+            "minPeers": 0,
+            "peerWindowSec": 60,
+            "clusterByOui": false,
+            "sequentialMac": false,
+            "notes": "Fitness Machine UUID Service",
+            "attentionNote": "",
+            "builtIn": false,
+            "kind": "HOME"
         },
         {
             "id": "fleet-flipper",
@@ -28522,12 +28613,20 @@
             "publisher": "fieldwatch"
         },
         {
-            "id": "fleet-honda",
+            "id": "0ad87577-6358-4583-8688-a59222fef730",
             "name": "Honda",
             "enabled": true,
             "matchAny": true,
             "colorIndex": 7,
             "rules": [
+                {
+                    "kind": "NAME_GLOB",
+                    "text": "HONDA*",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
                 {
                     "kind": "MANUFACTURER_ID",
                     "text": "",
@@ -28541,7 +28640,7 @@
                     "text": "Honda",
                     "companyId": 0,
                     "dataPrefixHex": "",
-                    "radio": "BLE",
+                    "radio": null,
                     "enabled": true
                 },
                 {
@@ -28549,7 +28648,7 @@
                     "text": "Acura",
                     "companyId": 0,
                     "dataPrefixHex": "",
-                    "radio": "BLE",
+                    "radio": null,
                     "enabled": true
                 }
             ],
@@ -28557,11 +28656,10 @@
             "peerWindowSec": 60,
             "clusterByOui": false,
             "sequentialMac": false,
-            "notes": "Honda or Acura phone-as-key / infotainment.",
+            "notes": "",
             "attentionNote": "",
-            "builtIn": true,
-            "kind": "VEHICLE",
-            "publisher": "fieldwatch"
+            "builtIn": false,
+            "kind": "VEHICLE"
         },
         {
             "id": "fleet-honeywell-home",
@@ -46510,6 +46608,120 @@
             "publisher": "fieldwatch"
         },
         {
+            "id": "4be35493-18da-4439-98e5-bffa8b6ee930",
+            "name": "Intelbras",
+            "enabled": true,
+            "matchAny": true,
+            "colorIndex": 6,
+            "rules": [
+                {
+                    "kind": "OUI",
+                    "text": "54:BA:D9",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "54:6C:AC",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "24:FD:0D",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "48:51:CF",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "30:E1:F1",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "80:85:44",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "18:0D:2C",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "D8:36:5F",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "80:8F:E8",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                }
+            ],
+            "minPeers": 0,
+            "peerWindowSec": 60,
+            "clusterByOui": false,
+            "sequentialMac": false,
+            "notes": "Brazilian routers",
+            "attentionNote": "",
+            "builtIn": false,
+            "kind": "ISP"
+        },
+        {
+            "id": "4b1263f9-4433-4bcc-aec5-7961474bd0dd",
+            "name": "Inventus Power",
+            "enabled": true,
+            "matchAny": true,
+            "colorIndex": 6,
+            "rules": [
+                {
+                    "kind": "OUI",
+                    "text": "90:0A:62",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                }
+            ],
+            "minPeers": 0,
+            "peerWindowSec": 60,
+            "clusterByOui": false,
+            "sequentialMac": false,
+            "notes": "Created from Wi-Fi 90:0A:62:D8:FA:AF. Keep the MAC rule to track this radio; keep name/UUID/mfg to match siblings.",
+            "attentionNote": "",
+            "builtIn": false,
+            "kind": "ISP"
+        },
+        {
             "id": "fleet-iosix",
             "name": "IOSiX",
             "enabled": true,
@@ -46666,6 +46878,14 @@
                     "companyId": 0,
                     "dataPrefixHex": "",
                     "radio": "BLE",
+                    "enabled": true
+                },
+                {
+                    "kind": "SERVICE_UUID",
+                    "text": "FD69",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
                     "enabled": true
                 }
             ],
@@ -48862,6 +49082,31 @@
             "publisher": "fieldwatch"
         },
         {
+            "id": "40c29bee-0b72-4a76-a1a8-0a4558d6e5aa",
+            "name": "Mercursys",
+            "enabled": true,
+            "matchAny": true,
+            "colorIndex": 6,
+            "rules": [
+                {
+                    "kind": "MAC_PREFIX",
+                    "text": "00:EB:D8",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                }
+            ],
+            "minPeers": 0,
+            "peerWindowSec": 60,
+            "clusterByOui": false,
+            "sequentialMac": false,
+            "notes": "Created from Wi-Fi 00:EB:D8:7E:8C:44. Keep the MAC rule to track this radio; keep name/UUID/mfg to match siblings.",
+            "attentionNote": "",
+            "builtIn": false,
+            "kind": "ISP"
+        },
+        {
             "id": "fleet-meshcore",
             "name": "MeshCore",
             "enabled": true,
@@ -48996,11 +49241,36 @@
             "publisher": "fieldwatch"
         },
         {
+            "id": "b11216a1-9907-4f77-94d7-1851363d5c39",
+            "name": "Mi Band's - Xiaomi",
+            "enabled": true,
+            "matchAny": true,
+            "colorIndex": 0,
+            "rules": [
+                {
+                    "kind": "SERVICE_UUID",
+                    "text": "FE95",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                }
+            ],
+            "minPeers": 0,
+            "peerWindowSec": 60,
+            "clusterByOui": false,
+            "sequentialMac": false,
+            "notes": "",
+            "attentionNote": "",
+            "builtIn": false,
+            "kind": "WEARABLE"
+        },
+        {
             "id": "fleet-microsoft",
             "name": "Microsoft Device",
             "enabled": true,
             "matchAny": true,
-            "colorIndex": 4,
+            "colorIndex": 6,
             "rules": [
                 {
                     "kind": "MANUFACTURER_ID",
@@ -49504,6 +49774,47 @@
             "publisher": "fieldwatch"
         },
         {
+            "id": "d0d436e1-4d70-4dce-b16b-3bb916b1c54d",
+            "name": "MitraStar",
+            "enabled": true,
+            "matchAny": true,
+            "colorIndex": 6,
+            "rules": [
+                {
+                    "kind": "OUI",
+                    "text": "84:0B:BB",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "EA:45:8B",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "E8:45:8B",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                }
+            ],
+            "minPeers": 0,
+            "peerWindowSec": 60,
+            "clusterByOui": false,
+            "sequentialMac": false,
+            "notes": "MitraStar routers and broadband gateways are designed to connect homes and businesses to the internet through technologies such as fiber, DSL, and mobile broadband. Depending on the model, they may provide Wi‑Fi, wired network ports, and features for managing connected devices and network traffic. Available capabilities vary by model and service provider.",
+            "attentionNote": "",
+            "builtIn": false,
+            "kind": "ISP"
+        },
+        {
             "id": "fleet-mojo",
             "name": "Mojo",
             "enabled": true,
@@ -49652,6 +49963,39 @@
             "builtIn": true,
             "kind": "SURVEILLANCE",
             "publisher": "fieldwatch"
+        },
+        {
+            "id": "ad0cdf84-9c7b-406b-84d7-718d143c77ad",
+            "name": "MXT",
+            "enabled": true,
+            "matchAny": true,
+            "colorIndex": 7,
+            "rules": [
+                {
+                    "kind": "NAME_GLOB",
+                    "text": "MXT-*",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "BLE",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "44:34:8F",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                }
+            ],
+            "minPeers": 0,
+            "peerWindowSec": 60,
+            "clusterByOui": false,
+            "sequentialMac": false,
+            "notes": "Brazilian brand Vehicular Tracker MXT INDUSTRIAL LTDA (MAXTRACK INDUSTRIAL LTDA)",
+            "attentionNote": "",
+            "builtIn": false,
+            "kind": "LAW_ENFORCEMENT"
         },
         {
             "id": "fleet-myq",
@@ -53167,6 +53511,72 @@
             "publisher": "fieldwatch"
         },
         {
+            "id": "900c4530-f537-4358-82b8-e3b9f6968f29",
+            "name": "Quantenna",
+            "enabled": true,
+            "matchAny": true,
+            "colorIndex": 6,
+            "rules": [
+                {
+                    "kind": "VENDOR_IE_OUI",
+                    "text": "00:26:86",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                }
+            ],
+            "minPeers": 0,
+            "peerWindowSec": 60,
+            "clusterByOui": false,
+            "sequentialMac": false,
+            "notes": "36 APs in the log matched vendor IE 00:26:86. Shared on-air ID, not a one-radio MAC. Change the name or class, then Save.",
+            "attentionNote": "",
+            "builtIn": false,
+            "kind": "ISP"
+        },
+        {
+            "id": "d500d801-3279-41c5-8980-bcf05e10e7db",
+            "name": "Quintic Headphone",
+            "enabled": true,
+            "matchAny": true,
+            "colorIndex": 5,
+            "rules": [
+                {
+                    "kind": "NAME_GLOB",
+                    "text": "QCY H3*",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                },
+                {
+                    "kind": "SERVICE_UUID",
+                    "text": "FEE8",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                },
+                {
+                    "kind": "MANUFACTURER_DATA",
+                    "text": "",
+                    "companyId": 21020,
+                    "dataPrefixHex": "41",
+                    "radio": null,
+                    "enabled": true
+                }
+            ],
+            "minPeers": 0,
+            "peerWindowSec": 60,
+            "clusterByOui": false,
+            "sequentialMac": false,
+            "notes": "Created from BLE 84:AC:60:02:87:D6. Keep the MAC rule to track this radio; keep name/UUID/mfg to match siblings.",
+            "attentionNote": "",
+            "builtIn": false,
+            "kind": "AUDIO"
+        },
+        {
             "id": "fleet-radiacode",
             "name": "RadiaCode",
             "enabled": true,
@@ -55888,6 +56298,39 @@
             "builtIn": true,
             "kind": "MESH",
             "publisher": "fieldwatch"
+        },
+        {
+            "id": "6156d702-8787-4cd8-bdbe-c22216425d15",
+            "name": "Rodstar",
+            "enabled": true,
+            "matchAny": false,
+            "colorIndex": 7,
+            "rules": [
+                {
+                    "kind": "SERVICE_UUID",
+                    "text": "0000AF30-0000-1000-8000-00805F9B34FB; AF30",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "RS-*BR",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                }
+            ],
+            "minPeers": 0,
+            "peerWindowSec": 60,
+            "clusterByOui": false,
+            "sequentialMac": false,
+            "notes": "Likely automotive Bluetooth LE head unit, advertised as “RS-???BR(BLE).” The device exposes service UUID AF30 and is connectable. Vehicle-related device classification is tentative; the advertisement does not independently confirm the product type.",
+            "attentionNote": "",
+            "builtIn": false,
+            "kind": "VEHICLE"
         },
         {
             "id": "fleet-roku",
@@ -59728,6 +60171,79 @@
             "publisher": "fieldwatch"
         },
         {
+            "id": "10889394-34ea-412a-81cd-414135a8503d",
+            "name": "Samsung Device",
+            "enabled": true,
+            "matchAny": true,
+            "colorIndex": 4,
+            "rules": [
+                {
+                    "kind": "VENDOR_IE_OUI",
+                    "text": "00:16:32",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "SERVICE_UUID",
+                    "text": "0000fd69-0000-1000-8000-00805f9b34fb",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "80:0D:3F",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                },
+                {
+                    "kind": "MANUFACTURER_DATA",
+                    "text": "0x0075",
+                    "companyId": 117,
+                    "dataPrefixHex": "42",
+                    "radio": null,
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "44:5C:E9",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                },
+                {
+                    "kind": "SERVICE_DATA",
+                    "text": "0x0075",
+                    "companyId": 0,
+                    "dataPrefixHex": "01",
+                    "radio": null,
+                    "enabled": true
+                },
+                {
+                    "kind": "SERVICE_UUID",
+                    "text": "FD69",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                }
+            ],
+            "minPeers": 0,
+            "peerWindowSec": 60,
+            "clusterByOui": false,
+            "sequentialMac": false,
+            "notes": "Samsung branded mobile devices or others",
+            "attentionNote": "",
+            "builtIn": false,
+            "kind": "PHONE"
+        },
+        {
             "id": "fleet-smarttag",
             "name": "Samsung SmartTags",
             "enabled": true,
@@ -59968,6 +60484,31 @@
             "builtIn": true,
             "kind": "VEHICLE",
             "publisher": "fieldwatch"
+        },
+        {
+            "id": "e8f2182c-9b20-449b-a58c-3f37b3340a8a",
+            "name": "Seiko Epson",
+            "enabled": true,
+            "matchAny": true,
+            "colorIndex": 6,
+            "rules": [
+                {
+                    "kind": "OUI",
+                    "text": "E2:BB:9E",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                }
+            ],
+            "minPeers": 0,
+            "peerWindowSec": 60,
+            "clusterByOui": false,
+            "sequentialMac": false,
+            "notes": "Created from Wi-Fi E2:BB:9E:E0:6A:9A. Address is randomized and may change; prefer name / UUID / manufacturer rules. Keep the MAC rule to track this radio; keep name/UUID/mfg to match siblings.",
+            "attentionNote": "",
+            "builtIn": false,
+            "kind": "ISP"
         },
         {
             "id": "fleet-sennheiser",
@@ -67570,6 +68111,47 @@
             "publisher": "fieldwatch"
         },
         {
+            "id": "36c1eecb-417b-4efe-b0be-b34c35f582bc",
+            "name": "Xiaomi Device",
+            "enabled": true,
+            "matchAny": true,
+            "colorIndex": 4,
+            "rules": [
+                {
+                    "kind": "SERVICE_UUID",
+                    "text": "FCC0",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "BLE",
+                    "enabled": true
+                },
+                {
+                    "kind": "SERVICE_UUID",
+                    "text": "FDAA",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                },
+                {
+                    "kind": "SERVICE_UUID",
+                    "text": "FDAB",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": null,
+                    "enabled": true
+                }
+            ],
+            "minPeers": 0,
+            "peerWindowSec": 60,
+            "clusterByOui": false,
+            "sequentialMac": false,
+            "notes": "Device Mobile",
+            "attentionNote": "",
+            "builtIn": false,
+            "kind": "PHONE"
+        },
+        {
             "id": "fleet-xiaomi-mihome",
             "name": "Xiaomi Mi Home",
             "enabled": true,
@@ -67648,6 +68230,39 @@
             "publisher": "fieldwatch"
         },
         {
+            "id": "ba59ea43-6e61-4a35-b847-7307ad62fc00",
+            "name": "Yamaha",
+            "enabled": true,
+            "matchAny": true,
+            "colorIndex": 7,
+            "rules": [
+                {
+                    "kind": "NAME_GLOB",
+                    "text": "YSCCU_*",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "BLE",
+                    "enabled": true
+                },
+                {
+                    "kind": "SERVICE_UUID",
+                    "text": "7905F431B5CE4E99A40F4B1E122D00D0",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "BLE",
+                    "enabled": true
+                }
+            ],
+            "minPeers": 0,
+            "peerWindowSec": 60,
+            "clusterByOui": false,
+            "sequentialMac": false,
+            "notes": "Yamaha Small Communication Control Unit (YSCCU)\nThis is the Bluetooth Low Energy (BLE) module built into Yamaha motorcycles and scooters to connect with the official Y-Connect app.",
+            "attentionNote": "",
+            "builtIn": false,
+            "kind": "VEHICLE"
+        },
+        {
             "id": "fleet-yuneec",
             "name": "Yuneec",
             "enabled": true,
@@ -67698,6 +68313,392 @@
             "builtIn": true,
             "kind": "HOME",
             "publisher": "fieldwatch"
+        },
+        {
+            "id": "6e237ff8-8fc7-4fd5-a77b-2e94aa846ed2",
+            "name": "ZHONGXING TELECOM LTD.",
+            "enabled": true,
+            "matchAny": true,
+            "colorIndex": 6,
+            "rules": [
+                {
+                    "kind": "VENDOR_IE_OUI",
+                    "text": "00:D0:D0",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                }
+            ],
+            "minPeers": 0,
+            "peerWindowSec": 60,
+            "clusterByOui": false,
+            "sequentialMac": false,
+            "notes": "3 APs in the log matched vendor IE 00:D0:D0. Shared on-air ID, not a one-radio MAC. Change the name or class, then Save.",
+            "attentionNote": "",
+            "builtIn": false,
+            "kind": "HOME"
+        },
+        {
+            "id": "5d0f99df-3e6b-4910-93bf-241bd367d0b3",
+            "name": "ZTE",
+            "enabled": true,
+            "matchAny": true,
+            "colorIndex": 6,
+            "rules": [
+                {
+                    "kind": "OUI",
+                    "text": "04:20:84",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "06:20:84",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "08:9A:C7",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "0A:9A:C7",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "0A:F6:06",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "14:CA:56",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "16:CA:56",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "20:08:89",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "2C:B6:C2",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "2E:B6:C2",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "38:91:48",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "3A:91:48",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "3C:F9:F0",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "3E:F9:F0",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "48:96:D9",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "48:D6:82",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "4A:96:D9",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "50:42:89",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "50:5D:7A",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "52:5D:7A",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "58:72:C9",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "5A:72:C9",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "60:14:66",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "80:2D:1A",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "82:2D:1A",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "94:28:6F",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "9C:63:5B",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "9E:63:5B",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "C0:51:5C",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "C0:94:AD",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "C2:51:5C",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "C2:94:AD",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "C4:27:28",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "C6:27:28",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "CC:29:BD",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "D8:31:39",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "D8:9A:0D",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "DA:31:39",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "DA:9A:0D",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "E4:66:AB",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "F0:0C:51",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "F2:0C:51",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                },
+                {
+                    "kind": "OUI",
+                    "text": "F4:2D:06",
+                    "companyId": 0,
+                    "dataPrefixHex": "",
+                    "radio": "WIFI",
+                    "enabled": true
+                }
+            ],
+            "minPeers": 0,
+            "peerWindowSec": 60,
+            "clusterByOui": false,
+            "sequentialMac": false,
+            "notes": "ZTE Routers",
+            "attentionNote": "",
+            "builtIn": false,
+            "kind": "ISP"
         },
         {
             "id": "fleet-zyxel",
@@ -68294,88 +69295,23 @@
             "publisher": "fieldwatch"
         },
         {
-            "id": "5d0f99df-3e6b-4910-93bf-241bd367d0b3",
-            "name": "ZTE",
+            "id": "0c52ed4a-052a-4dde-acdb-cc538085cd86",
+            "name": "ESP32",
             "enabled": true,
             "matchAny": true,
             "colorIndex": 6,
             "rules": [
                 {
-                    "kind": "OUI",
-                    "text": "9C:63:5B",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": "WIFI",
-                    "enabled": true
-                },
-                {
-                    "kind": "OUI",
-                    "text": "04:20:84",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
+                    "kind": "MANUFACTURER_ID",
+                    "text": "",
+                    "companyId": 741,
+                    "dataPrefixHex": "741",
                     "radio": null,
-                    "enabled": true
-                },
-                {
-                    "kind": "OUI",
-                    "text": "0A:9A:C7",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": null,
-                    "enabled": true
-                }
-            ],
-            "minPeers": 0,
-            "peerWindowSec": 60,
-            "clusterByOui": false,
-            "sequentialMac": false,
-            "notes": "ZTE Routers",
-            "attentionNote": "",
-            "builtIn": false,
-            "kind": "ISP"
-        },
-        {
-            "id": "10889394-34ea-412a-81cd-414135a8503d",
-            "name": "Samsung Device",
-            "enabled": true,
-            "matchAny": true,
-            "colorIndex": 4,
-            "rules": [
-                {
-                    "kind": "VENDOR_IE_OUI",
-                    "text": "00:16:32",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": "WIFI",
                     "enabled": true
                 },
                 {
                     "kind": "SERVICE_UUID",
-                    "text": "0000fd69-0000-1000-8000-00805f9b34fb",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": null,
-                    "enabled": true
-                },
-                {
-                    "kind": "OUI",
-                    "text": "80:0D:3F",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": null,
-                    "enabled": true
-                },
-                {
-                    "kind": "MANUFACTURER_DATA",
-                    "text": "0x0075",
-                    "companyId": 117,
-                    "dataPrefixHex": "42",
-                    "radio": null,
-                    "enabled": true
-                },
-                {
-                    "kind": "OUI",
-                    "text": "44:5C:E9",
+                    "text": "6E400001-B5A3-F393-E0A9-E50E24DCCA9E",
                     "companyId": 0,
                     "dataPrefixHex": "",
                     "radio": null,
@@ -68386,240 +69322,10 @@
             "peerWindowSec": 60,
             "clusterByOui": false,
             "sequentialMac": false,
-            "notes": "Samsung branded mobile devices or others",
-            "attentionNote": "",
-            "builtIn": false,
-            "kind": "PHONE"
-        },
-        {
-            "id": "cf278caf-7c6d-4e5a-be50-0a6c1292252c",
-            "name": "Fitness Machine",
-            "enabled": true,
-            "matchAny": true,
-            "colorIndex": 6,
-            "rules": [
-                {
-                    "kind": "SERVICE_UUID",
-                    "text": "1826",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": "BLE",
-                    "enabled": true
-                }
-            ],
-            "minPeers": 0,
-            "peerWindowSec": 60,
-            "clusterByOui": false,
-            "sequentialMac": false,
-            "notes": "Fitness Machine UUID Service",
+            "notes": "",
             "attentionNote": "",
             "builtIn": false,
             "kind": "HOME"
-        },
-        {
-            "id": "ad0cdf84-9c7b-406b-84d7-718d143c77ad",
-            "name": "MXT",
-            "enabled": true,
-            "matchAny": true,
-            "colorIndex": 7,
-            "rules": [
-                {
-                    "kind": "NAME_GLOB",
-                    "text": "MXT-*",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": "BLE",
-                    "enabled": true
-                },
-                {
-                    "kind": "OUI",
-                    "text": "44:34:8F",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": "WIFI",
-                    "enabled": true
-                }
-            ],
-            "minPeers": 0,
-            "peerWindowSec": 60,
-            "clusterByOui": false,
-            "sequentialMac": false,
-            "notes": "Brazilian brand Vehicular tracker MXT INDUSTRIAL LTDA (MAXTRACK INDUSTRIAL LTDA)",
-            "attentionNote": "",
-            "builtIn": false,
-            "kind": "VEHICLE"
-        },
-        {
-            "id": "4be35493-18da-4439-98e5-bffa8b6ee930",
-            "name": "Intelbras",
-            "enabled": true,
-            "matchAny": true,
-            "colorIndex": 6,
-            "rules": [
-                {
-                    "kind": "OUI",
-                    "text": "54:BA:D9",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": "WIFI",
-                    "enabled": true
-                },
-                {
-                    "kind": "OUI",
-                    "text": "54:6C:AC",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": null,
-                    "enabled": true
-                },
-                {
-                    "kind": "OUI",
-                    "text": "24:FD:0D",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": null,
-                    "enabled": true
-                },
-                {
-                    "kind": "OUI",
-                    "text": "48:51:CF",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": null,
-                    "enabled": true
-                },
-                {
-                    "kind": "OUI",
-                    "text": "30:E1:F1",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": null,
-                    "enabled": true
-                },
-                {
-                    "kind": "OUI",
-                    "text": "80:85:44",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": null,
-                    "enabled": true
-                },
-                {
-                    "kind": "OUI",
-                    "text": "18:0D:2C",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": null,
-                    "enabled": true
-                }
-            ],
-            "minPeers": 0,
-            "peerWindowSec": 60,
-            "clusterByOui": false,
-            "sequentialMac": false,
-            "notes": "Brazilian routers",
-            "attentionNote": "",
-            "builtIn": false,
-            "kind": "ISP"
-        },
-        {
-            "id": "36c1eecb-417b-4efe-b0be-b34c35f582bc",
-            "name": "Xiaomi Device",
-            "enabled": true,
-            "matchAny": true,
-            "colorIndex": 4,
-            "rules": [
-                {
-                    "kind": "SERVICE_UUID",
-                    "text": "FCC0",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": "BLE",
-                    "enabled": true
-                },
-                {
-                    "kind": "SERVICE_UUID",
-                    "text": "FDAA",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": null,
-                    "enabled": true
-                }
-            ],
-            "minPeers": 0,
-            "peerWindowSec": 60,
-            "clusterByOui": false,
-            "sequentialMac": false,
-            "notes": "Device Mobile",
-            "attentionNote": "",
-            "builtIn": false,
-            "kind": "PHONE"
-        },
-        {
-            "id": "ba59ea43-6e61-4a35-b847-7307ad62fc00",
-            "name": "Yamaha",
-            "enabled": true,
-            "matchAny": true,
-            "colorIndex": 7,
-            "rules": [
-                {
-                    "kind": "NAME_GLOB",
-                    "text": "YSCCU_*",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": "BLE",
-                    "enabled": true
-                },
-                {
-                    "kind": "SERVICE_UUID",
-                    "text": "7905F431B5CE4E99A40F4B1E122D00D0",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": "BLE",
-                    "enabled": true
-                }
-            ],
-            "minPeers": 0,
-            "peerWindowSec": 60,
-            "clusterByOui": false,
-            "sequentialMac": false,
-            "notes": "Yamaha Small Communication Control Unit (YSCCU)\nThis is the Bluetooth Low Energy (BLE) module built into Yamaha motorcycles and scooters to connect with the official Y-Connect app.",
-            "attentionNote": "",
-            "builtIn": false,
-            "kind": "VEHICLE"
-        },
-        {
-            "id": "6156d702-8787-4cd8-bdbe-c22216425d15",
-            "name": "Rodstar",
-            "enabled": true,
-            "matchAny": false,
-            "colorIndex": 7,
-            "rules": [
-                {
-                    "kind": "SERVICE_UUID",
-                    "text": "0000AF30-0000-1000-8000-00805F9B34FB; AF30",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": null,
-                    "enabled": true
-                },
-                {
-                    "kind": "OUI",
-                    "text": "RS-*BR",
-                    "companyId": 0,
-                    "dataPrefixHex": "",
-                    "radio": null,
-                    "enabled": true
-                }
-            ],
-            "minPeers": 0,
-            "peerWindowSec": 60,
-            "clusterByOui": false,
-            "sequentialMac": false,
-            "notes": "Likely automotive Bluetooth LE head unit, advertised as “RS-???BR(BLE).” The device exposes service UUID AF30 and is connectable. Vehicle-related device classification is tentative; the advertisement does not independently confirm the product type.",
-            "attentionNote": "",
-            "builtIn": false,
-            "kind": "VEHICLE"
         }
     ]
 }
